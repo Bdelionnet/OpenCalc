@@ -1,7 +1,7 @@
-package com.opencalculator
+package com.calc.opencalculator
 
-import com.opencalculator.calculator.parser.NumberFormatter
-import com.opencalculator.calculator.parser.NumberingSystem
+import com.calc.opencalculator.calculator.parser.NumberFormatter
+import com.calc.opencalculator.calculator.parser.NumberingSystem
 import org.junit.Assert.assertEquals
 import org.junit.BeforeClass
 import org.junit.Test

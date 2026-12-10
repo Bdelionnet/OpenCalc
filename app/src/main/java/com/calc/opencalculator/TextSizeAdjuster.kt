@@ -1,4 +1,4 @@
-package com.opencalculator
+package com.calc.opencalculator
 
 import android.content.Context
 import android.content.res.Configuration

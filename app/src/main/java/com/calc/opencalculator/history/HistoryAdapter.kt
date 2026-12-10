@@ -1,4 +1,4 @@
-package com.opencalculator.history
+package com.calc.opencalculator.history
 
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -12,8 +12,8 @@ import android.view.ViewGroup
 import android.widget.TextView
 import android.widget.Toast
 import androidx.recyclerview.widget.RecyclerView
-import com.opencalculator.MyPreferences
-import com.opencalculator.R
+import com.calc.opencalculator.MyPreferences
+import com.calc.opencalculator.R
 
 class HistoryAdapter(
     private var history: MutableList<History>,

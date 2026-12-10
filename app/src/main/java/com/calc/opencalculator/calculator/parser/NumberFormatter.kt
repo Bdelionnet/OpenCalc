@@ -1,4 +1,4 @@
-package com.opencalculator.calculator.parser
+package com.calc.opencalculator.calculator.parser
 
 object NumberFormatter {
     fun format(

@@ -1,9 +1,9 @@
-package com.opencalculator
+package com.calc.opencalculator
 
 import android.content.Context
 import androidx.appcompat.app.AppCompatDelegate.*
 import androidx.preference.PreferenceManager
-import com.opencalculator.history.History
+import com.calc.opencalculator.history.History
 import com.google.gson.Gson
 
 class MyPreferences(context: Context) {

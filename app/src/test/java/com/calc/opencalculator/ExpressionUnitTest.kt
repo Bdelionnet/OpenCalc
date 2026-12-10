@@ -1,7 +1,7 @@
-package com.opencalculator
+package com.calc.opencalculator
 
-import com.opencalculator.calculator.Calculator
-import com.opencalculator.calculator.parser.Expression
+import com.calc.opencalculator.calculator.Calculator
+import com.calc.opencalculator.calculator.parser.Expression
 import org.junit.Assert.assertEquals
 import org.junit.BeforeClass
 import org.junit.Test

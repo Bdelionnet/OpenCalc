@@ -1,4 +1,4 @@
-package com.opencalculator.history
+package com.calc.opencalculator.history
 
 import com.google.gson.annotations.SerializedName
 import java.util.UUID

@@ -1,4 +1,4 @@
-package com.opencalculator
+package com.calc.opencalculator
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -17,6 +17,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.opencalculator", appContext.packageName)
+        assertEquals("com.calc.opencalculator", appContext.packageName)
     }
 }

@@ -1,6 +1,6 @@
-package com.opencalculator.calculator.parser
+package com.calc.opencalculator.calculator.parser
 
-import com.opencalculator.calculator.syntax_error
+import com.calc.opencalculator.calculator.syntax_error
 
 class Expression {
 

@@ -1,9 +1,9 @@
-package com.opencalculator
+package com.calc.opencalculator
 
 import android.content.pm.ActivityInfo
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.opencalculator.activities.MainActivity
+import com.calc.opencalculator.activities.MainActivity
 import org.junit.Test
 import org.junit.runner.RunWith
 

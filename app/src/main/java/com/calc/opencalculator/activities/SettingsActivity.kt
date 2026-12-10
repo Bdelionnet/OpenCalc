@@ -1,4 +1,4 @@
-package com.opencalculator.activities
+package com.calc.opencalculator.activities
 
 import android.app.Activity
 import android.content.Context
@@ -11,11 +11,11 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
-import com.opencalculator.MyPreferences
-import com.opencalculator.R
-import com.opencalculator.Themes
-import com.opencalculator.calculator.parser.NumberingSystem
-import com.opencalculator.util.ScientificMode
+import com.calc.opencalculator.MyPreferences
+import com.calc.opencalculator.R
+import com.calc.opencalculator.Themes
+import com.calc.opencalculator.calculator.parser.NumberingSystem
+import com.calc.opencalculator.util.ScientificMode
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class SettingsActivity : AppCompatActivity() {

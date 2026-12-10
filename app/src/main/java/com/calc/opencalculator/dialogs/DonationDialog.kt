@@ -1,4 +1,4 @@
-package com.opencalculator.dialogs
+package com.calc.opencalculator.dialogs
 
 import android.content.Context
 import android.content.Intent
@@ -7,7 +7,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import android.widget.ImageView
 import androidx.appcompat.app.AlertDialog
-import com.opencalculator.R
+import com.calc.opencalculator.R
 
 class DonationDialog (
     private var context: Context,

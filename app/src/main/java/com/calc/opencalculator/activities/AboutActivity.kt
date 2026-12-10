@@ -1,4 +1,4 @@
-package com.opencalculator.activities
+package com.calc.opencalculator.activities
 
 import android.os.Bundle
 import android.view.ViewGroup
@@ -8,12 +8,12 @@ import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
-import com.opencalculator.BuildConfig
-import com.opencalculator.MyPreferences
-import com.opencalculator.R
-import com.opencalculator.Themes
-import com.opencalculator.databinding.ActivityAboutBinding
-import com.opencalculator.dialogs.DonationDialog
+import com.calc.opencalculator.BuildConfig
+import com.calc.opencalculator.MyPreferences
+import com.calc.opencalculator.R
+import com.calc.opencalculator.Themes
+import com.calc.opencalculator.databinding.ActivityAboutBinding
+import com.calc.opencalculator.dialogs.DonationDialog
 
 class AboutActivity : AppCompatActivity() {
     private lateinit var binding: ActivityAboutBinding

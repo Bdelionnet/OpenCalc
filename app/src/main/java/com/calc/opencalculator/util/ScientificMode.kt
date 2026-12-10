@@ -1,4 +1,4 @@
-package com.opencalculator.util
+package com.calc.opencalculator.util
 
 import android.content.Context
 
@@ -8,9 +8,9 @@ object ScientificMode {
         scientificModeTypes: ScientificModeTypes
     ): String {
         return when (scientificModeTypes) {
-            ScientificModeTypes.OFF -> context.getString(com.opencalculator.R.string.settings_general_scientific_mode_hide_desc)
-            ScientificModeTypes.NOT_ACTIVE -> context.getString(com.opencalculator.R.string.settings_general_scientific_mode_deactivate_desc)
-            ScientificModeTypes.ACTIVE -> context.getString(com.opencalculator.R.string.settings_general_scientific_mode_desc)
+            ScientificModeTypes.OFF -> context.getString(com.calc.opencalculator.R.string.settings_general_scientific_mode_hide_desc)
+            ScientificModeTypes.NOT_ACTIVE -> context.getString(com.calc.opencalculator.R.string.settings_general_scientific_mode_deactivate_desc)
+            ScientificModeTypes.ACTIVE -> context.getString(com.calc.opencalculator.R.string.settings_general_scientific_mode_desc)
         }
     }
 

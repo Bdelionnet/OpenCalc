@@ -1,4 +1,4 @@
-package com.opencalculator.calculator
+package com.calc.opencalculator.calculator
 
 import android.os.Build
 import java.math.BigDecimal

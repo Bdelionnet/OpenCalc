@@ -1,4 +1,4 @@
-package com.opencalculator
+package com.calc.opencalculator
 
 import android.app.Application
 import androidx.appcompat.app.AppCompatDelegate.*

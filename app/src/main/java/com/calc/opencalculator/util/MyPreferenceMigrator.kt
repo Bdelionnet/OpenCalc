@@ -1,5 +1,5 @@
 import android.content.SharedPreferences
-import com.opencalculator.util.ScientificModeTypes
+import com.calc.opencalculator.util.ScientificModeTypes
 
 /**
  * Handles migration of SharedPreferences values between different data types.
